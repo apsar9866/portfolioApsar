@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apsar — Computer Science Engineer | Portfolio</title>
+  <meta name="description" content="Portfolio of Apsar — Computer Science Engineer. Recent graduate, trained at Satya Technologies. Skills: Java, Spring Boot, Full Stack, React, MySQL." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#97a0b8; --accent:#6ee7b7; --glass:rgba(255,255,255,0.03);
+      --maxw:1000px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#071028 0%, #071834 100%);color:#e6eef8;line-height:1.6}
+    .container{max-width:var(--maxw);margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#38bdf8);display:flex;align-items:center;justify-content:center;font-weight:800;color:#042028}
+    h1{margin:0;font-size:1.4rem}
+    nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 340px;gap:28px;margin-top:28px;align-items:center}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 24px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+    .intro h2{margin:0 0 6px 0;font-size:1.6rem}
+    .intro p{color:var(--muted);margin:0 0 12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:linear-gradient(90deg,var(--accent),#34d399);color:#042028;font-weight:700;text-decoration:none}
+    .meta{display:flex;gap:12px;color:var(--muted);font-size:0.95rem;margin-top:8px}
+    .right-card{display:flex;flex-direction:column;gap:12px}
+    .stats{display:flex;gap:12px;justify-content:space-between}
+    .stat{flex:1;background:var(--glass);padding:12px;border-radius:10px;text-align:center}
+
+    section{margin-top:22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .skills-list{display:flex;flex-wrap:wrap;gap:8px}
+    .pill{padding:8px 10px;border-radius:999px;background:rgba(255,255,255,0.04);font-weight:600;color:var(--muted)}
+
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{display:flex;gap:12px;align-items:center}
+    .project .thumb{width:84px;height:64px;border-radius:8px;background:linear-gradient(135deg,#0b1220,#071028);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+    .project h4{margin:0}
+    footer{margin-top:28px;color:var(--muted);text-align:center;padding:18px 0}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:600px){
+      .grid-3{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start}
+      .logo{width:48px;height:48px}
+    }
+
+    /* small animation */
+    .reveal{transform:translateY(8px);opacity:0;animation:reveal 600ms ease forwards}
+    .reveal.delay{animation-delay:120ms}
+    @keyframes reveal{to{transform:none;opacity:1}}
+
+    /* contact form */
+    .contact-form{display:grid;gap:8px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:inherit}
+    input::placeholder,textarea::placeholder{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AS</div>
+        <div>
+          <h1>Apsar — Computer Science Engineer</h1>
+          <div style="color:var(--muted);font-size:0.92rem">Recent graduate · Satya Technologies alumnus · Full Stack developer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card intro reveal">
+        <h2>Hi — I'm <strong>Apsar</strong></h2>
+        <p>I recently graduated with a degree in Computer Science Engineering from <strong>Krishnaveni Engineering College for Women, Kesanupalli</strong>. I completed professional training at <strong>Satya Technologies</strong>, where I focused on Core Java, Spring Boot and Full Stack development. I'm passionate about building practical, user-first applications and solving real problems with code.</p>
+
+        <div class="meta">
+          <div>📍 Kesanupalli, India</div>
+          <div>🎓 Recent Graduate</div>
+          <div>💼 Open to Opportunities</div>
+        </div>
+
+        <div style="margin-top:14px">
+          <a class="btn" href="#contact">Hire / Contact</a>
+          <a class="btn" style="margin-left:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);font-weight:700" href="#projects">View Projects</a>
+        </div>
+      </section>
+
+      <aside class="right-card">
+        <div class="card stat reveal delay">
+          <div style="font-size:0.88rem;color:var(--muted)">Education</div>
+          <div style="font-weight:700;margin-top:6px">B.E. Computer Science</div>
+          <div style="color:var(--muted);font-size:0.9rem">Krishnaveni Engineering College for Women, Kesanupalli</div>
+          <div style="font-size:0.86rem;color:var(--muted);margin-top:8px">Graduated: 2025</div>
+        </div>
+
+        <div class="card stat reveal">
+          <div style="font-size:0.88rem;color:var(--muted)">Training</div>
+          <div style="font-weight:700;margin-top:6px">Satya Technologies</div>
+          <div style="color:var(--muted);font-size:0.9rem">Core Java · Spring Boot · Full Stack Essentials</div>
+        </div>
+
+        <div class="card stat reveal delay">
+          <div style="font-size:0.88rem;color:var(--muted)">Contact</div>
+          <div style="font-weight:700;margin-top:6px">Email</div>
+          <div style="color:var(--muted);font-size:0.9rem">sdapsar2004@gmail.com</div>
+        </div>
+      </aside>
+    </main>
+
+    <section id="skills" class="card reveal">
+      <h3 style="margin-top:0">Skills</h3>
+      <div class="skills-list">
+        <span class="pill">Core Java</span>
+        <span class="pill">Spring Boot</span>
+        <span class="pill">REST APIs</span>
+        <span class="pill">HTML & CSS</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">React</span>
+        <span class="pill">MySQL</span>
+        <span class="pill">Git & GitHub</span>
+        <span class="pill">Unit Testing</span>
+      </div>
+    </section>
+
+    <section id="projects" class="card projects reveal">
+      <h3 style="margin-top:0">Projects (select highlights)</h3>
+
+      <div class="project">
+        <div class="thumb">P1</div>
+        <div>
+          <h4>Online Grocery Marketplace (React, Node.js, MySQL)</h4>
+          <p style="color:var(--muted);margin:6px 0">Built a marketplace project implementing product listing, cart, and order management. Implemented responsive UI and RESTful backend.</p>
+          <div style="font-size:0.9rem;color:var(--muted)">Role: Frontend & integration · Tools: React, Axios, Node, MySQL</div>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="thumb">P2</div>
+        <div>
+          <h4>Student Portal (Spring Boot, Thymeleaf, MySQL)</h4>
+          <p style="color:var(--muted);margin:6px 0">A student information portal with authentication, role-based access, and CRUD operations for courses and results.</p>
+          <div style="font-size:0.9rem;color:var(--muted)">Role: Backend Developer · Tools: Java, Spring Boot, MySQL</div>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="thumb">P3</div>
+        <div>
+          <h4>Portfolio Website (HTML, CSS, JavaScript)</h4>
+          <p style="color:var(--muted);margin:6px 0">This single-page portfolio (you can host it on GitHub Pages or Netlify).</p>
+        </div>
+      </div>
+
+      <p style="color:var(--muted);margin-top:8px;font-size:0.95rem">Want these project entries linked to code or live demos? Replace the project thumbnails with screenshots and add <code>&lt;a&gt;</code> links to GitHub or live sites.</p>
+    </section>
+
+    <section id="about" class="card reveal">
+      <h3 style="margin-top:0">About Me</h3>
+      <p style="color:var(--muted);margin:0">I am a problem solver who enjoys building full-stack applications. During my coursework and training at Satya Technologies, I focused on practical, hands-on projects that taught me the complete development lifecycle — from designing REST APIs to building responsive user interfaces. I actively contribute to group projects, enjoy code reviews, and continuously learn new technologies to improve product quality.</p>
+    </section>
+
+    <section id="contact" class="card reveal">
+      <h3 style="margin-top:0">Contact</h3>
+      <p style="color:var(--muted);margin-top:0">I'm open to internships and junior developer roles. Let's connect!</p>
+
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <form class="contact-form" onsubmit="sendEmail(event)">
+            <input type="text" id="name" placeholder="Your name" required />
+            <input type="email" id="email" placeholder="Your email" required />
+            <textarea id="message" rows="5" placeholder="Message" required></textarea>
+            <div style="display:flex;gap:8px">
+              <button class="btn" type="submit">Send Email</button>
+              <a class="btn" href="#" onclick="downloadResume()" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);">Download Resume</a>
+            </div>
+          </form>
+        </div>
+
+        <div style="min-width:200px;color:var(--muted)">
+          <div style="margin-bottom:8px"><strong>Email</strong><div>sdapsar2004@gmail.com</div></div>
+       
+          <div><strong>LinkedIn</strong><div><a href="#" style="color:var(--accent);text-decoration:none">https://www.linkedin.com/in/sayyad-apsar-016a3022a</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div> © <span id="year"></span> Apsar</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    function sendEmail(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value;
+      const email=document.getElementById('email').value;
+      const message=document.getElementById('message').value;
+      // simple mailto fallback
+      const subject=encodeURIComponent('Portfolio contact from '+name);
+      const body=encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      window.location.href = `mailto:sdapsar2004@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    function downloadResume(){
+      // Replace with your resume file path or hosted URL
+      const resumeUrl = 'https://drive.google.com/file/d/14fSmxC0BvtyL8toO53wOj3ExaEiMcJWS/view?usp=drivesdk';
+      window.open(resumeUrl, '_blank');
+    }
+  </script>
+</body>
+</html>
